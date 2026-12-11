@@ -25,9 +25,9 @@ def rpm_array = ""
 def FILE = ""
 def getDockerImage() {
     if (params.Bleed) {
-        return "ts-dockerhub.lsst.org/robotsal:latest"
+        return "rubincr.lsst.org/robotsal:latest"
     } else {
-        return "ts-dockerhub.lsst.org/robotsal:release"
+        return "rubincr.lsst.org/robotsal:release"
     } 
 }
 
