@@ -37,7 +37,7 @@ pipeline {
     }
     agent {
         docker { 
-            image 'ts-dockerhub.lsst.org/robotsal:latest'
+            image 'rubincr.lsst.org/robotsal:latest'
             args '-w ' + _home + 
             ' -e AWS_ACCESS_KEY_ID=${env.AWS_KEY_ID} -e AWS_SECRET_ACCESS_KEY=${env.AWS_SECRET_KEY} ' + 
             ' -e LSST_USE_KAFKA=true ' +

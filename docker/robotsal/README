@@ -18,8 +18,6 @@ It creates an image based on the lsstts/robot:latest image, and installs all SAL
 The image is also configured with the necessary SAL Environment Variables.
 
 * LSST_SDK_INSTALL=$HOME/repos/ts_sal
-* OSPL_HOME=$HOME/repos/ts_opensplice/OpenSpliceDDS/V6.4.1/HDE/x86_64.linux
-* LSST_DDS_DOMAIN=citest
 * JAVA_HOME=/etc/alternatives/java_sdk_1.8.0_openjdk
 
 The user is saluser and testing should done with that account.
